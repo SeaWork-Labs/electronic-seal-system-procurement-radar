@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "电子印章系统招投标商机雷达"
+display_name_en: "Electronic Seal System Opportunity Radar"
+short_description: "发现电子印章系统商机并核验签章平台、证书验签、集成与实施范围"
+description: "查询电子印章平台、签章服务器、证书验签及生命周期管理公告；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $electronic-seal-system-procurement-radar 查找电子印章系统招投标线索，并按公告核验签章平台、证书验签、接口集成和采购阶段。"
+examples_zh:
+  - "查全国近30天电子印章系统采购公告，先看第1页。"
+  - "查江苏电子签章项目，区分平台软件、签章服务器和证书验签服务。"
+  - "分析近6个月电子印章系统招投标公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide electronic seal system procurement notices from the past 30 days, starting with page one."
+  - "Find electronic signing projects in Jiangsu, distinguishing platform software, signing servers, and certificate verification services."
+  - "Analyze the regional distribution of electronic seal system tender notices over six months, stating sample limits."
+interface:
+  display_name: "电子印章系统招投标商机雷达"
+  short_description: "发现电子印章系统商机并核验签章平台、证书验签、集成与实施范围"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $electronic-seal-system-procurement-radar 查找并核验电子印章系统招投标商机。"
